@@ -22,3 +22,5 @@ packages = ["src/hirsch_csh_critique"]
 [tool.uv.sources]
 gaia-lang = { path = "../Gaia", editable = true }
 csh-superconductivity-gaia = { path = "../csh-superconductivity-gaia", editable = true }
+h3s-superconductivity-gaia = { path = "../h3s-superconductivity-gaia", editable = true }
+lah10-superconductivity-gaia = { path = "../lah10-superconductivity-gaia", editable = true }
